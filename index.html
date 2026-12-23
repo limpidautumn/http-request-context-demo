@@ -5,6 +5,25 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>http-request-context-demo</title>
+    <script id="request-context" type="application/json">
+      {{ dict
+            "method" .Req.Method
+            "scheme" (placeholder "http.request.scheme")
+            "host" .Req.Host
+            "path" .OriginalReq.URL.Path
+            "query" .OriginalReq.URL.RawQuery
+            "protocol" .Req.Proto
+            "remoteAddr" .Req.RemoteAddr
+            "clientIP" .ClientIP
+            "headers" .Req.Header
+            | toJson }}
+    </script>
+    <script>
+      // Restore theme
+      if (localStorage.theme) {
+        document.documentElement.style.colorScheme = localStorage.theme;
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -4,6 +4,7 @@ const licenses = [
   ["React DOM", "react-dom"],
   ["Scheduler", "scheduler"],
   ["Heroicons", "heroicons"],
+  ["highlight.js", "highlight.js"],
 ];
 
 export default function About() {
