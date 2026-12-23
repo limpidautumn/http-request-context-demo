@@ -1,6 +1,12 @@
 header {
-  font-size: 1rem;
-  padding: 1em 2em;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  font-size: 1.5rem;
+  line-height: 1em;
+
+  padding: 0.5em 24px;
   background-color: light-dark(#137, #137);
   color: light-dark(#fff, #fff);
 
@@ -13,11 +19,30 @@ header {
 header a {
   color: inherit;
   text-decoration: none;
+
+  transition: text-shadow 0.25s ease;
+}
+
+header a:hover {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
 }
 
 .site-title {
   font-weight: 600;
-  font-size: 1.5em;
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-weight: 300;
+}
+
+.theme-toggle svg {
+  display: block;
+  width: 1em;
+  height: 1em;
 }
 
 /* When the page scrolls down, shrink the header. */
@@ -26,11 +51,11 @@ header a {
     animation: shrink linear both;
     animation-duration: auto;
     animation-timeline: scroll(root block);
-    animation-range: 0 2rem;
+    animation-range: 0 4rem;
   }
 }
 @keyframes shrink {
   to {
-    font-size: 0.8rem;
+    font-size: 1.25rem;
   }
 }

@@ -15,3 +15,13 @@
 body {
   margin: 0;
 }
+
+/* Clear button style. */
+button {
+  all: unset;
+  display: block;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: auto;
+}
