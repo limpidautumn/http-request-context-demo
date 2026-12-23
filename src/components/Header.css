@@ -1,0 +1,36 @@
+header {
+  font-size: 1rem;
+  padding: 1em 2em;
+  background-color: light-dark(#137, #137);
+  color: light-dark(#fff, #fff);
+
+  /* Pin to top of page. */
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-title {
+  font-weight: 600;
+  font-size: 1.5em;
+}
+
+/* When the page scrolls down, shrink the header. */
+@supports (animation-timeline: scroll()) {
+  header {
+    animation: shrink linear both;
+    animation-duration: auto;
+    animation-timeline: scroll(root block);
+    animation-range: 0 2rem;
+  }
+}
+@keyframes shrink {
+  to {
+    font-size: 0.8rem;
+  }
+}
