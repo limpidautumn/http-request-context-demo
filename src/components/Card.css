@@ -1,8 +1,11 @@
 .card-wrap {
   flex: 1;
+  /* Removes the minimum width constraint on flex, allowing shrinkage. */
+  min-width: 0;
+  padding: 16px 48px 32px;
+
   display: flex;
   justify-content: center;
-  padding: 16px 48px 32px;
 }
 
 .card {
@@ -15,10 +18,10 @@
 }
 
 /* Clean up excess margins on the first and last children of the container. */
-.demo > :first-child {
+.card > :first-child {
   margin-block-start: 0;
 }
-.demo > :last-child {
+.card > :last-child {
   margin-block-end: 0;
 }
 
