@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light dark;
+  font:
+    16px/1.5 system-ui,
+    sans-serif;
+
+  /* Disable scroll anchoring on the root scroll container. */
+  overflow-anchor: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+/* Clear button style. */
+button {
+  all: unset;
+  display: block;
+  cursor: pointer;
+}
+button:focus-visible {
+  outline: auto;
+}
